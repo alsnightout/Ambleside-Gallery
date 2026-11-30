@@ -16,6 +16,8 @@ window.artworks = [
         artistPage: null,
         featured: false
     },
+   
+
 
     // ==================================================
     // ANDREA HENNINGS
@@ -1889,6 +1891,45 @@ window.artworks = [
         price: 2000,
         category: "painting",
         image: "images/price-fall-color-pathway-hero.webp",
+        heroImage: null,
+        artistPage: "artists/morgan-samuel-price.html",
+        featured: false
+    },
+
+    {
+        artist: "Morgan Samuel Price",
+        title: "After the Tempest",
+        medium: "Oil on Panel",
+        dimensions: null,
+        price: 7800,
+        category: "painting",
+        image: "images/price-after-the-tempest.webp",
+        heroImage: null,
+        artistPage: "artists/morgan-samuel-price.html",
+        featured: false
+    },
+
+    {
+        artist: "Morgan Samuel Price",
+        title: "Alure",
+        medium: "Oil on Panel",
+        dimensions: null,
+        price: 5000,
+        category: "painting",
+        image: "images/price-alure.webp",
+        heroImage: null,
+        artistPage: "artists/morgan-samuel-price.html",
+        featured: false
+    },
+
+      {
+        artist: "Morgan Samuel Price",
+        title: "High Falls",
+        medium: "Oil on Panel",
+        dimensions: null,
+        price: 15000,
+        category: "painting",
+        image: "images/price-high-falls.webp",
         heroImage: null,
         artistPage: "artists/morgan-samuel-price.html",
         featured: false
