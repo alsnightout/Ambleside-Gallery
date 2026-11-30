@@ -769,7 +769,7 @@ window.artworks = [
         dimensions: '24" × 36"',
         price: 2200,
         category: "painting",
-        image: "images/houghton-many-paths.jpg",
+        image: "images/houghton-many-paths-hero.webp",
         heroImage: null,
         artistPage: "artists/elissa-houghton.html",
         featured: false
@@ -782,7 +782,7 @@ window.artworks = [
         dimensions: '48" × 36"',
         price: 4800,
         category: "painting",
-        image: "images/houghton-05.jpg",
+        image: "images/houghton-endless-search-hero.webp",
         heroImage: null,
         artistPage: "artists/elissa-houghton.html",
         featured: false
@@ -932,7 +932,7 @@ window.artworks = [
     {
         artist: "Guan Weixing",
         title: "African Girl",
-        medium: null,
+        medium: "GICLEE",
         dimensions: null,
         price: "inquire for price",
         category: "painting",
@@ -1668,18 +1668,7 @@ window.artworks = [
         artistPage: "artists/matthew-hillier.html",
         featured: false
     },
-        {
-        artist: "Matthew Hillier",
-        title: "Leopard Misty Mountain",
-        medium: null,
-        dimensions: null,
-        price: null,
-        category: "painting",
-        image: "images/hillier-leopard-misty-mountain-hero.webp",
-        heroImage: null,
-        artistPage: "artists/matthew-hillier.html",
-        featured: false
-    },
+   
     // ==================================================
     // MICHELLE SIDER
     // ==================================================
