@@ -538,18 +538,6 @@ window.artworks = [
         featured: true
     },
 
-    {
-        artist: "Deborah Squier",
-        title: "Essence",
-        medium: "Oil on Linen",
-        dimensions: '30" × 30"',
-        price: 6600,
-        category: "painting",
-        image: "images/squier-essence.jpg",
-        heroImage: null,
-        artistPage: "artists/deborah-squier.html",
-        featured: false
-    },
        {
         artist: "Deborah Squier",
         title: "Adagio",
