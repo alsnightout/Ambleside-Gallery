@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore additional paintings, watercolors, photography and sculpture available through Ambleside Gallery.">
+    <title>Additional Works | Ambleside Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="logo">
+            <a href="index.html">AMBLESIDE GALLERY</a>
+        </div>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="artists.html">Artists</a>
+            <a href="additional-works-clean.html">Additional Works</a>
+            <a href="exhibitions.html">Exhibitions</a>
+            <a href="music.html">Music at Ambleside</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ADDITIONAL WORKS INTRO -->
+        <section class="collection-header">
+            <p class="eyebrow">AMBLESIDE GALLERY</p>
+            <h1>Additional Works</h1>
+            <p class="collection-intro">
+                Discover a thoughtfully curated selection of fine art beyond our represented artists, reflecting the breadth and character of Ambleside Gallery.
+            </p>
+        </section>
+
+        <!-- ARTWORK FILTERS -->
+        <section class="collection-categories" aria-label="Filter additional works">
+            <button class="collection-filter active" type="button" data-filter="all">All Works</button>
+            <button class="collection-filter" type="button" data-filter="painting">Painting</button>
+            <button class="collection-filter" type="button" data-filter="watercolor">Watercolor</button>
+            <button class="collection-filter" type="button" data-filter="photography">Photography</button>
+            <button class="collection-filter" type="button" data-filter="sculpture">Sculpture</button>
+        </section>
+
+        <!-- ARTWORK COUNT -->
+        <div class="collection-count-wrap">
+            <p id="additionalWorksCount"></p>
+        </div>
+
+        <!-- ARTWORK GRID -->
+        <section class="collection-grid" id="additionalWorksGrid"></section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <h2>AMBLESIDE GALLERY</h2>
+                <p>Fine Art Gallery</p>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <h3>Explore</h3>
+                    <a href="artists.html">Artists</a>
+                    <a href="additional-works-clean.html">Additional Works</a>
+                    <a href="exhibitions.html">Exhibitions</a>
+                </div>
+
+                <div>
+                    <h3>Gallery</h3>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="music.html">Music at Ambleside</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ambleside Gallery</p>
+        </div>
+    </footer>
+
+    <!-- ARTWORK LIGHTBOX -->
+    <div class="artwork-lightbox"
+         id="additionalWorksLightbox"
+         role="dialog"
+         aria-modal="true"
+         aria-label="Artwork viewer">
+
+        <button class="lightbox-close" type="button" aria-label="Close artwork viewer">
+            &times;
+        </button>
+
+        <button class="lightbox-arrow lightbox-prev"
+                type="button"
+                aria-label="Previous image">
+            &larr;
+        </button>
+
+        <div class="lightbox-content">
+            <img id="additionalWorksLightboxImage" src="" alt="">
+
+            <div class="lightbox-info">
+                <h2 id="additionalWorksLightboxTitle"></h2>
+                <p id="additionalWorksLightboxCounter"></p>
+            </div>
+        </div>
+
+        <button class="lightbox-arrow lightbox-next"
+                type="button"
+                aria-label="Next image">
+            &rarr;
+        </button>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="artwork-data.js"></script>
+    <script src="additional-works.js"></script>
+
+</body>
+</html>
