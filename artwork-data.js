@@ -280,7 +280,7 @@ window.artworks = [
         title: "Jerusalem Alley",
         medium: "Ceramic",
         dimensions: "",
-        price: 2800,
+        price: "Sold",
         category: "sculpture",
 
         image: "images/caviness-jerusalem-alley.jpg",
@@ -288,6 +288,21 @@ window.artworks = [
         images: [
             "images/caviness-jerusalem-alley.jpg"
         ],
+
+        heroImage: null,
+        artistPage: "artists/brad-bryan-caviness.html",
+        featured: false
+    },
+
+    {
+        artist: "Brad & Bryan Caviness",
+        title: "Jerusalem Stairway",
+        medium: "Ceramic",
+        dimensions: "",
+        price: 4500,
+        category: "sculpture",
+
+        image: "images/caviness-jerusalem-stairway.webp",
 
         heroImage: null,
         artistPage: "artists/brad-bryan-caviness.html",
