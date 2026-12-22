@@ -516,16 +516,17 @@ window.artworks = [
 
     {
         artist: "Deborah Squier",
-        title: "Lingering Light",
+        title: "Epiphany",
         medium: "Pastel",
         dimensions: '22" × 30"',
         price: 4600,
         category: "painting",
-        image: null,
+        image: "images/squier-epiphany.webp",
         heroImage: null,
         artistPage: "artists/deborah-squier.html",
         featured: false
     },
+    
 
     {
         artist: "Deborah Squier",
@@ -1748,7 +1749,7 @@ window.artworks = [
         dimensions: '31" × 31"',
         price: 8750,
         category: "painting",
-        image: "images/sider-seeking-light.jpg",
+        image: "images/sider-seeking-light.webp",
         heroImage: null,
         artistPage: "artists/michelle-sider.html",
         featured: false
@@ -2485,7 +2486,7 @@ window.artworks = [
         dimensions: '42" × 36"',
         price: 13000,
         category: "painting",
-        image: "images/oversmith-winters-gate.jpeg",
+        image: "images/oversmith-winters-gate-hero.webp",
         heroImage: null,
         artistPage: "artists/richard-oversmith.html",
         featured: true
@@ -2693,12 +2694,12 @@ window.artworks = [
     },
      {
         artist: "Tom Christopher",
-        title: "Untitled",
+        title: "Distant Fog",
         medium: "Pastel",
         dimensions: null,
         price: null,
         category: "painting",
-        image: "images/christopher-untitled.webp",
+        image: "images/christopher-distant-fog.webp",
         heroImage: null,
         artistPage: "artists/tom-christopher.html",
         featured: false
@@ -2853,7 +2854,7 @@ window.artworks = [
         dimensions: "",
         price: 2800,
         category: "painting",
-        image: "images/dyakonov-studio-7.webp",
+        image: "images/dyakonov-studio-7-hero.webp",
         heroImage: null,
         artistPage: "artists/tatyana-dyakonov.html",
         featured: true
