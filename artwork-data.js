@@ -256,46 +256,6 @@ window.artworks = [
 
     {
         artist: "Brad & Bryan Caviness",
-        title: "Hall of Great Thinkers",
-        medium: "Ceramic",
-        dimensions: "",
-        price: 2400,
-        category: "sculpture",
-
-        image: "images/caviness-hall-of-great-thinkers-02.jpg",
-
-        images: [
-            "images/caviness-hall-of-great-thinkers-02.jpg",
-            "images/caviness-hall-of-great-thinkers-03.jpg",
-            "images/caviness-great-hall-of-thinkers-detail-01.jpg"
-        ],
-
-        heroImage: null,
-        artistPage: "artists/brad-bryan-caviness.html",
-        featured: false
-    },
-
-    {
-        artist: "Brad & Bryan Caviness",
-        title: "Jerusalem Alley",
-        medium: "Ceramic",
-        dimensions: "",
-        price: "Sold",
-        category: "sculpture",
-
-        image: "images/caviness-jerusalem-alley.jpg",
-
-        images: [
-            "images/caviness-jerusalem-alley.jpg"
-        ],
-
-        heroImage: null,
-        artistPage: "artists/brad-bryan-caviness.html",
-        featured: false
-    },
-
-    {
-        artist: "Brad & Bryan Caviness",
         title: "Jerusalem Stairway",
         medium: "Ceramic",
         dimensions: "",
@@ -433,7 +393,7 @@ window.artworks = [
         title: "Storm",
         medium: "Bronze sculpture",
         dimensions: '16" × 23"',
-        price: 20000,
+        price: 30000,
         category: "sculpture",
         image: "images/mcnees-storm-hero.webp",
         heroImage: null,
@@ -477,36 +437,6 @@ window.artworks = [
         image: "images/mcnees-spring-02.jpg",
         heroImage: null,
         artistPage: "artists/connie-mcnees.html",
-        featured: false
-    },
-
-    // ==================================================
-    // DAVID EASTON
-    // ==================================================
-
-    {
-        artist: "David Easton",
-        title: "Breakfast Table in Yellow",
-        medium: "Watercolor on paper",
-        dimensions: null,
-        price: 2800,
-        category: "watercolor",
-        image: "images/easton-breakfast-table-in-yellow-hero.png",
-        heroImage: null,
-        artistPage: null,
-        featured: false
-    },
-
-    {
-        artist: "David Easton",
-        title: "Cyclamen",
-        medium: "Watercolor",
-        dimensions: null,
-        price: 2400,
-        category: "watercolor",
-        image: "images/easton-cyclamen-hero.png",
-        heroImage: null,
-        artistPage: null,
         featured: false
     },
 
@@ -636,7 +566,7 @@ window.artworks = [
         title: "Broken Wing Bluff",
         medium: "Pastel",
         dimensions: '22" × 30"',
-        price: 9600,
+        price: 4500,
         category: "painting",
         image: "images/paravano-broken-wing-bluff-hero.png",
         heroImage: null,
@@ -672,7 +602,7 @@ window.artworks = [
         title: "Fishing Trawlers",
         medium: "Oil on Canvas",
         dimensions: '22" × 30"',
-        price: 9600,
+        price: 8500,
         category: "painting",
         image: "images/paravano-fishing-trawlers-hero.webp",
         heroImage: null,
@@ -836,17 +766,28 @@ window.artworks = [
 
     {
         artist: "Frank Eber",
-        title: "Car & Palm Trees",
-        medium: "",
+        title: "Needs Work",
+        medium: null,
         dimensions: '11" × 14"',
-        price: null,
+        price: 1600,
         category: "painting",
         image: "images/eber-car-and-palm-tree-hero.png",
         heroImage: null,
         artistPage: "artists/frank-eber.html",
         featured: false
     },
-
+ {
+        artist: "Frank Eber",
+        title: "Moonstone Coast",
+        medium: null,
+        dimensions: null,
+        price: 1400,
+        category: "painting",
+        image: null,
+        heroImage: null,
+        artistPage: "artists/frank-eber.html",
+        featured: false
+    },
     {
         artist: "Frank Eber",
         title: "Cascade",
@@ -920,36 +861,11 @@ window.artworks = [
     // GUAN WEIXING
     // ==================================================
 
-    {
-        artist: "Guan Weixing",
-        title: "Aged Farmer",
-        medium: "GICLEE",
-        dimensions: '14" × 19"',
-        price: "inquire for price",
-        category: "painting",
-        image: "images/weixing-aged-farmer-giclee.webp",
-        heroImage: null,
-        artistPage: "artists/guan-weixing.html",
-        featured: true
-    },
-
-    {
-        artist: "Guan Weixing",
-        title: "African Girl",
-        medium: "GICLEE",
-        dimensions: null,
-        price: "inquire for price",
-        category: "painting",
-        image: "images/weixing-african-girl.webp",
-        heroImage: null,
-        artistPage: "artists/guan-weixing.html",
-        featured: true
-    },
 
     {
         artist: "Guan Weixing",
         title: "Miao Provenience",
-        medium: null,
+        medium: "Watercolor",
         dimensions: null,
         price: "inquire for price",
         category: "painting",
@@ -959,18 +875,6 @@ window.artworks = [
         featured: true
     },
 
-    {
-        artist: "Guan Weixing",
-        title: "Autumn in Village",
-        medium: "GICLEE",
-        dimensions: '21" × 30"',
-        price: "inquire for price",
-        category: "painting",
-        image: null,
-        heroImage: null,
-        artistPage: "artists/guan-weixing.html",
-        featured: false
-    },
 
     {
         artist: "Guan Weixing",
@@ -987,77 +891,12 @@ window.artworks = [
 
     {
         artist: "Guan Weixing",
-        title: "Autumn Rhythm",
-        medium: "GICLEE",
-        dimensions: '20" × 29"',
-        price: "inquire for price",
-        category: "painting",
-        image: "images/weixing-autumn-rhythm.webp",
-        heroImage: null,
-        artistPage: "artists/guan-weixing.html",
-        featured: false
-    },
-
-    {
-        artist: "Guan Weixing",
-        title: "First Look into the World",
-        medium: "GICLEE",
-        dimensions: '20" × 15"',
-        price: "inquire for price",
-        category: "painting",
-        image: null,
-        heroImage: null,
-        artistPage: "artists/guan-weixing.html",
-        featured: false
-    },
-
-    {
-        artist: "Guan Weixing",
         title: "Lexington Lady",
         medium: "Watercolor",
         dimensions: '14" × 19"',
         price: "inquire for price",
         category: "watercolor",
         image: "images/weixing-lexington-lady.webp",
-        heroImage: null,
-        artistPage: "artists/guan-weixing.html",
-        featured: true
-    },
-
-    {
-        artist: "Guan Weixing",
-        title: "Morning Star Lily",
-        medium: "GICLEE",
-        dimensions: '21" × 29"',
-        price: "inquire for price",
-        category: "painting",
-        image: null,
-        heroImage: null,
-        artistPage: "artists/guan-weixing.html",
-        featured: false
-    },
-
-    {
-        artist: "Guan Weixing",
-        title: "Pastoral Plateau",
-        medium: "GICLEE",
-        dimensions: '25" × 45"',
-        price: "inquire for price",
-        category: "painting",
-        image: null,
-        heroImage: null,
-        artistPage: "artists/guan-weixing.html",
-        featured: false
-    },
-
-    {
-        artist: "Guan Weixing",
-        title: "Peasant Viewing the Opera",
-        medium: "GICLEE",
-        dimensions: '26" × 40"',
-        price: "inquire for price",
-        category: "painting",
-        image: "images/weixing-peasant-viewing-the-opera.webp",
         heroImage: null,
         artistPage: "artists/guan-weixing.html",
         featured: true
@@ -1080,7 +919,7 @@ window.artworks = [
         artist: "Guan Weixing",
         title: "Tajik Woman",
         medium: "Watercolor",
-        dimensions: null,
+        dimensions: '17" × 22"',
         price: "inquire for price",
         category: "watercolor",
         image: "images/weixing-tajik-woman.webp",
@@ -1173,7 +1012,7 @@ window.artworks = [
         title: "The Niagara & The Unicorn",
         medium: "",
         dimensions: "",
-        price: null,
+        price: 4900,
         category: "painting",
         image: "images/gamper-the-niagara-and-the-unicorn-hero.webp",
         heroImage: null,
@@ -1198,18 +1037,6 @@ window.artworks = [
         featured: false
     },
 
-    {
-        artist: "Karl Wennergren",
-        title: "Two Squashes",
-        medium: "Oil on canvas",
-        dimensions: "",
-        price: "sold",
-        category: "painting",
-        image: "images/wennergren-two-squashes-hero.webp",
-        heroImage: null,
-        artistPage: null,
-        featured: true
-    },
 
     // ==================================================
     // KATRIEL SREBNIK
@@ -1218,7 +1045,7 @@ window.artworks = [
     {
         artist: "Katriel Srebnik",
         title: "A village in Normandie",
-        medium: "Oil",
+        medium: "Oil on Panel",
         dimensions: "",
         price: 1800,
         category: "painting",
@@ -1231,7 +1058,7 @@ window.artworks = [
     {
         artist: "Katriel Srebnik",
         title: "A Winter's Ride",
-        medium: "Oil on panel",
+        medium: "Oil on Panel",
         dimensions: '18" × 20"',
         price: 3900,
         category: "painting",
@@ -1244,7 +1071,7 @@ window.artworks = [
     {
         artist: "Katriel Srebnik",
         title: "After the Rains",
-        medium: "Oil on panel",
+        medium: "Oil on Panel",
         dimensions: '12" × 16"',
         price: 2900,
         category: "painting",
@@ -1257,7 +1084,7 @@ window.artworks = [
     {
         artist: "Katriel Srebnik",
         title: "Chevron Sunset in Paris",
-        medium: "Oil on panel",
+        medium: "Oil on Panel",
         dimensions: "",
         price: 2900,
         category: "painting",
@@ -1270,7 +1097,7 @@ window.artworks = [
     {
         artist: "Katriel Srebnik",
         title: "Conductor Making the Rounds",
-        medium: "Oil",
+        medium: "Oil on Panel",
         dimensions: "",
         price: 1800,
         category: "painting",
@@ -1283,7 +1110,7 @@ window.artworks = [
     {
         artist: "Katriel Srebnik",
         title: "Crystal Morning Tournai, Belgium",
-        medium: "Oil on panel",
+        medium: "Oil on Panel",
         dimensions: '9" × 12"',
         price: 1600,
         category: "painting",
@@ -1328,7 +1155,7 @@ window.artworks = [
         title: "curious",
         medium: "Mixed media",
         dimensions: '24" × 30"',
-        price: null,
+        price: 6800,
         category: "painting",
         image: "images/ethier-curious.jpg",
         heroImage: null,
@@ -1354,7 +1181,7 @@ window.artworks = [
         title: "Fluent in paradox",
         medium: "Mixed media",
         dimensions: '24" × 30"',
-        price: null,
+        price: 6800,
         category: "painting",
         image: "images/ethier-fluent-in-paradox.jpg",
         heroImage: null,
@@ -1432,7 +1259,7 @@ window.artworks = [
         title: "Sovereign",
         medium: "Mixed media",
         dimensions: '24" × 30"',
-        price: null,
+        price: 6800,
         category: "painting",
         image: "images/ethier-sovereign.jpg",
         heroImage: null,
@@ -1458,7 +1285,7 @@ window.artworks = [
         title: "Unapologetically alive",
         medium: "Mixed media",
         dimensions: '24" × 30"',
-        price: null,
+        price: 6800,
         category: "painting",
         image: "images/ethier-unapologetically-alive.jpg",
         heroImage: null,
@@ -1471,22 +1298,9 @@ window.artworks = [
         title: "Unfiltered truth",
         medium: "Mixed media",
         dimensions: '30" × 30"',
-        price: null,
+        price: 6800,
         category: "painting",
         image: "images/ethier-unfiltered-truth.jpg",
-        heroImage: null,
-        artistPage: "artists/lisa-ethier.html",
-        featured: false
-    },
-
-    {
-        artist: "Lisa Ethier",
-        title: "Unshakeable",
-        medium: "Mixed media",
-        dimensions: '30" × 40"',
-        price: "sold",
-        category: "painting",
-        image: "images/ethier-unshakeable.jpg",
         heroImage: null,
         artistPage: "artists/lisa-ethier.html",
         featured: false
@@ -1535,18 +1349,6 @@ window.artworks = [
         featured: true
     },
 
-    {
-        artist: "Lindy Schillaci",
-        title: "Turquoise Bowl",
-        medium: "Oil on panel",
-        dimensions: '13" × 15"',
-        price: "sold",
-        category: "painting",
-        image: "images/schillaci-turquoise-bowl-hero.png",
-        heroImage: null,
-        artistPage: "artists/lindy-schillaci.html",
-        featured: false
-    },
 
     {
         artist: "Lindy Schillaci",
@@ -1613,7 +1415,7 @@ window.artworks = [
         title: "Into the Light",
         medium: "Acrylic on panel",
         dimensions: '24" × 48"',
-        price: 28000,
+        price: 2800,
         category: "painting",
         image: "images/hillier-into-the-light-hero.webp",
         heroImage: null,
@@ -2219,7 +2021,7 @@ window.artworks = [
         title: "Morning Mist, Cornwall England",
         medium: "Oil on canvas",
         dimensions: '33" × 46"',
-        price: 8600,
+        price: 6500,
         category: "painting",
         image: "images/archer-nature-and-man-hero.png",
         heroImage: null,
@@ -2565,7 +2367,7 @@ window.artworks = [
         title: "Lone Tree",
         medium: "Oil on canvas",
         dimensions: null,
-        price: null,
+        price: 2300,
         category: "painting",
         image: "images/sedlack-lone-tree.webp",
         heroImage: null,
@@ -2621,7 +2423,7 @@ window.artworks = [
         title: "BW Street Study",
         medium: "Pastel",
         dimensions: '19" × 16"',
-        price: 950,
+        price: 1200,
         category: "painting",
         image: "images/christopher-b&w-street-scene-hero.png",
         heroImage: null,
@@ -2633,7 +2435,7 @@ window.artworks = [
         title: "Street Study II",
         medium: "Pastel",
         dimensions: null,
-        price: null,
+        price: 950,
         category: "painting",
         image: "images/christopher-street-scene-II-hero.webp",
         heroImage: null,
@@ -2685,7 +2487,7 @@ window.artworks = [
         title: "Street Scene #3",
         medium: "Pastel",
         dimensions: '20" × 16"',
-        price: 750,
+        price: 1200,
         category: "painting",
         image: "images/christopher-street-scene-III-hero.jpg",
         heroImage: null,
@@ -2835,7 +2637,7 @@ window.artworks = [
         title: "Splendid Day",
         medium: "Oil on canvas",
         dimensions: '48" × 36"',
-        price: 4000,
+        price: 4800,
         category: "painting",
         image: "images/musser-fleck-splendid-day-hero.webp",
         heroImage: null,
@@ -2854,7 +2656,7 @@ window.artworks = [
         dimensions: "",
         price: 2800,
         category: "painting",
-        image: "images/dyakonov-studio-7-hero.webp",
+        image: "images/dyakonov-studio-7.webp",
         heroImage: null,
         artistPage: "artists/tatyana-dyakonov.html",
         featured: true
