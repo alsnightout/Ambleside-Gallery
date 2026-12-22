@@ -1247,7 +1247,7 @@ window.artworks = [
         dimensions: '12" × 16"',
         price: 2900,
         category: "painting",
-        image: "images/srebnik-after-the-rains-hero.webp",
+        image: "images/srebnik-after-the-rains.webp",
         heroImage: null,
         artistPage: "artists/katriel-srebnik.html",
         featured: true
@@ -1260,7 +1260,7 @@ window.artworks = [
         dimensions: "",
         price: 2900,
         category: "painting",
-        image: "images/srebnik-chevron-sunset-in-paris-hero.webp",
+        image: "images/srebnik-chevron-sunset-in-paris.webp",
         heroImage: null,
         artistPage: "artists/katriel-srebnik.html",
         featured: false
@@ -1299,7 +1299,7 @@ window.artworks = [
         dimensions: "",
         price: 2900,
         category: "painting",
-        image: "images/srebnik-evening-in-paris-hero.webp",
+        image: "images/srebnik-evening-in-paris.webp",
         heroImage: null,
         artistPage: "artists/katriel-srebnik.html",
         featured: false
@@ -1312,7 +1312,7 @@ window.artworks = [
         dimensions: "",
         price: 2500,
         category: "painting",
-        image: "images/srebnik-sunlight-and-shadow-in-paris-hero.webp",
+        image: "images/srebnik-sunlight-and-shadow-in-paris.webp",
         heroImage: null,
         artistPage: "artists/katriel-srebnik.html",
         featured: false
