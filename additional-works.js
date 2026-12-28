@@ -1,3 +1,4 @@
+
 /* =========================================
    AMBLESIDE GALLERY
    ADDITIONAL WORKS + ARTWORK VIEWER
@@ -5,14 +6,14 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    const grid = document.getElementById("additionalWorksGrid");
-    const count = document.getElementById("additionalWorksCount");
+    const grid = document.getElementById("collectionGrid");
+    const count = document.getElementById("collectionCount");
     const filters = document.querySelectorAll(".collection-filter");
 
-    const lightbox = document.getElementById("additionalWorksLightbox");
-    const lightboxImage = document.getElementById("additionalWorksLightboxImage");
-    const lightboxTitle = document.getElementById("additionalWorksLightboxTitle");
-    const lightboxCounter = document.getElementById("additionalWorksLightboxCounter");
+    const lightbox = document.getElementById("collectionLightbox");
+    const lightboxImage = document.getElementById("collectionLightboxImage");
+    const lightboxTitle = document.getElementById("collectionLightboxTitle");
+    const lightboxCounter = document.getElementById("collectionLightboxCounter");
 
     const closeButton = lightbox?.querySelector(".lightbox-close");
     const nextButton = lightbox?.querySelector(".lightbox-next");
@@ -27,6 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
         count.textContent = "Artwork data could not be loaded.";
         return;
     }
+
 
     /* =========================================
        REPRESENTED ARTISTS
