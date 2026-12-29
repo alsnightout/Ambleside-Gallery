@@ -100,11 +100,11 @@ window.artworks = [
         price: 7400,
         category: "sculpture",
 
-        image: "images/caviness-Athens.jpg",
+        image: "images/caviness-athens-detail-01.jpg",
 
         images: [
-            "images/caviness-Athens.jpg",
-            "images/caviness-athens-detail-01.jpg"
+            "images/caviness-athens-detail-01.jpg",
+            "images/caviness-Athens.jpg"
         ],
 
         heroImage: null,
@@ -201,13 +201,13 @@ window.artworks = [
         price: 2400,
         category: "sculpture",
 
-        image: "images/caviness-french-town-02.jpg",
+        image: "images/caviness-french-town-lightup.jpg",
 
         images: [
-            "images/caviness-french-town-02.jpg",
             "images/caviness-french-town-lightup.jpg",
             "images/caviness-french-town-detail-01.jpg",
-            "images/caviness-french-town-detail-02.jpg"
+            "images/caviness-french-town-detail-02.jpg",
+            "images/caviness-french-town-02.jpg"
         ],
 
         heroImage: null,
@@ -298,11 +298,11 @@ window.artworks = [
         price: 1200,
         category: "sculpture",
 
-        image: "images/caviness-normans-castle-01.jpg",
+        image: "images/caviness-normans-castle-france.jpg",
 
         images: [
-            "images/caviness-normans-castle-01.jpg",
-            "images/caviness-normans-castle-france.jpg"
+            "images/caviness-normans-castle-france.jpg",
+            "images/caviness-normans-castle-01.jpg"
         ],
 
         heroImage: null,
@@ -318,11 +318,11 @@ window.artworks = [
         price: 2800,
         category: "sculpture",
 
-        image: "images/caviness-petra-01.jpg",
+        image: "images/caviness-petra-02.jpg",
 
         images: [
-            "images/caviness-petra-01.jpg",
             "images/caviness-petra-02.jpg",
+            "images/caviness-petra-01.jpg",
             "images/caviness-petra-detail-01.jpg"
         ],
 
