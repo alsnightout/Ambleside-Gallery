@@ -298,9 +298,10 @@ window.artworks = [
         price: 1200,
         category: "sculpture",
 
-        image: "images/caviness-normans-castle-france.jpg",
+        image: "images/caviness-normans-castle-00.webp",
 
         images: [
+            "images/caviness-normans-castle-00.webp",
             "images/caviness-normans-castle-france.jpg",
             "images/caviness-normans-castle-01.jpg"
         ],
