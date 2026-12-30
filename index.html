@@ -1,1150 +1,381 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta
-        name="description"
-        content="Ambleside Gallery — fine art, paintings, sculpture and photography."
-    >
-
-    <title>Ambleside Gallery</title>
-
-    <!-- This connects your HTML to your CSS file -->
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Original fine art in historic Biltmore Village, Asheville. Established in Manchester, England, in 1982. Explore the artists represented by Ambleside Gallery.">
+    <title>Ambleside Gallery | Fine Art in Historic Biltmore Village</title>
+    <!-- Preview only. Before publishing, remove the noindex tag and change index.html links to index.html. -->
+    <link rel="stylesheet" href="homepage-refined.css">
 </head>
-
-
-<body>
-
-
-    <!-- =========================================
-         HEADER / NAVIGATION
-    ========================================== -->
-
-    <header class="site-header">
-
-        <div class="logo">
-
-            <a href="index.html">
-                AMBLESIDE GALLERY
-            </a>
-
+<body class="ag-hybrid">
+    <a class="ag-skip" href="#main">Skip to content</a>
+    <header class="ag-header">
+        <div class="ag-header-inner ag-container">
+            <div class="ag-masthead">
+                <a class="ag-wordmark" href="index.html" aria-label="Ambleside Gallery home">Ambleside Gallery</a>
+                <p class="ag-origin">Established in England &middot; 1982</p>
+            </div>
+            <nav class="ag-nav" aria-label="Main navigation">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="artists.html">Artists</a>
+                <a href="additional-works.html">Additional Works</a>
+                <a href="exhibitions.html">Exhibitions</a>
+                <a href="music.html">Music at Ambleside</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
         </div>
-
-
-        <nav class="main-nav">
-
-            <a href="index.html">Home</a>
-
-            <a href="artists.html">Artists</a>
-
-            <a href="additional-works.html">Additional Works</a>
-
-            <a href="exhibitions.html">Exhibitions</a>
-
-            <a href="music.html">Music at Ambleside</a>
-
-            <a href="about.html">About</a>
-
-            <a href="contact.html">Contact Us</a>
-
-        </nav>
-
     </header>
 
-
-
-    <!-- =========================================
-         HERO SECTION
-    ========================================== -->
-
-  <section class="hero">
-
-    <img
-        id="heroArtwork"
-        class="hero-artwork"
-        src="images/carroll-nod-to-sunflowers-hero.webp"
-        alt="Nod to Sunflowers by Nancy Carroll"
-    >
-
-    <div class="hero-overlay">
-
-        <div class="hero-content">
-
-            <p class="eyebrow">
-                AMBLESIDE GALLERY
-            </p>
-
-           <h1 class="hero-title">
-    <span class="hero-title-main">
-        Art that stirs <br>
-            the soul</br>
-    </span>
-
-    <span class="hero-title-secondary">
-        <i>and enriches life.</i>
-    </span>
-</h1>
-            <a
-                href="artists.html"
-                class="button button-light"
-            >
-                Explore the Artists
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-        <!-- =========================================
-             WELCOME
-        ========================================== -->
-
-        <section class="welcome section">
-
-            <div class="section-container narrow">
-
-
-                <p class="eyebrow">
-                    AMBLESIDE GALLERY
-                </p>
-
-
-                <h2>
-                    Welcome
-                </h2>
-
-
-                <p class="large-paragraph">
-
-                    Ambleside is a home for works of
-                    exceptional artistry.
-
-                </p>
-
-
-                <p>
-
-                    We present paintings, sculpture
-                    and photography in a setting designed
-                    to honor the work, the artists and
-                    the people who collect it.
-
-                </p>
-
-
-                <p>
-
-                    Explore our collection, discover
-                    featured works, meet our artists
-                    and experience current and past
-                    exhibitions.
-
-                </p>
-
-
+    <main id="main">
+        <!-- An intentionally still opening image. The complete, rotating artworks
+             in Selected Works below provide the homepage's only slideshow. -->
+        <section class="ag-hero" id="agHero" aria-labelledby="agHeroTitle">
+            <div class="ag-hero-media">
+                <img id="agHeroImage" class="ag-hero-image" src="images/weixing-shandong-villager.webp" alt="Watercolor portrait by Guan Weixing" fetchpriority="high">
             </div>
-
-        </section>
-
-
-
-        <!-- =========================================
-             FEATURED LINKS
-        ========================================== -->
-
-        <section class="featured-links">
-
-
-            <!-- ADDITIONAL WORKS -->
-
-            <article class="feature-card">
-
-                <a href="additional-works.html">
-
-                 <div class="feature-image">
-                    <img
-                        id="collectionShuffle"
-                        src="images/carroll-nod-to-sunflowers-hero.webp"
-                        alt="Artwork from the Ambleside Gallery collection"
-                        loading="eager"
-                        decoding="async"
-                        >
-
+            <div class="ag-hero-content ag-container">
+                <div class="ag-hero-copy">
+                    <h1 id="agHeroTitle">Art that stirs<br>the soul <em>and enriches life.</em></h1>
+                    <a class="ag-hero-button" id="agHeroLink" href="artists/guan-weixing.html">Discover Guan Weixing <span aria-hidden="true">&rarr;</span></a>
                 </div>
-
-
-                    <div class="feature-info">
-
-                        <p class="eyebrow">
-                            DISCOVER
-                        </p>
-
-                        <h3>
-                            Additional Works
-                        </h3>
-
-                        <p>
-                            View the collection →
-                        </p>
-
-                    </div>
-
-                </a>
-
-            </article>
-
-
-
-            <!-- FEATURED ART -->
-
-            <article class="feature-card">
-
-                <a href="artists.html">
-
-                    <div class="feature-image">
-                        <img
-                            id="featuredShuffle"
-                            src="images/botz-marriage-of-physics-metaphysics-hero.png"
-                            alt="Featured artwork at Ambleside Gallery"
-                            loading="eager"
-                            decoding="async"
-                            >
-                    </div>
-
-
-                    <div class="feature-info">
-
-                        <p class="eyebrow">
-                            CURATED
-                        </p>
-
-                        <h3>
-                            Featured
-                        </h3>
-
-                        <p>
-                            Discover featured works →
-                        </p>
-
-                    </div>
-
-                </a>
-
-            </article>
-
-        </section>  
-        
-
-        <!-- =========================================
-             SEARCH
-        ========================================== -->
-
-        <section class="search-section section">
-
-            <div class="section-container narrow">
-
-
-                <p class="eyebrow">
-                    DISCOVER
-                </p>
-
-
-                <h2>
-                    Search our collection
-                    & exhibitions
-                </h2>
-
-
-                <form class="search-form"
-                      action="search.html"
-                      method="get"
-                      role="search">
-
-                    <input
-                        type="search"
-                        name="q"
-                        placeholder="Search artists, artwork or exhibitions"
-                        aria-label="Search the Ambleside Gallery collection"
-                        required
-                    >
-
-
-                    <button type="submit">
-                        Search
-                    </button>
-
-                </form>
-
-
             </div>
-
         </section>
 
-
-
-        <!-- =========================================
-             ABOUT THE GALLERY
-        ========================================== -->
-
-        <section class="about-block gallery-about">
-
-
-            <div class="about-image">
-
-                <img
-                    src="images/amblesideawardpic.jpg"
-                    alt="Ambleside Gallery Grand Opening, November 12, 2026, from 5:30 to 8:30 PM at 30 All Souls Crescent, Asheville, North Carolina."
-                >
-
+        <!-- One editorial composition, one selected artwork at a time. -->
+        <section class="ag-intro ag-container" aria-labelledby="agIntroTitle">
+            <div class="ag-story">
+                <p class="ag-kicker">Welcome to Ambleside</p>
+                <h2 id="agIntroTitle">From Manchester<br class="ag-wide-break"> to Biltmore Village.</h2>
+                <p>Founded in Manchester, England, in 1982, Ambleside Gallery is now at home in Asheville's historic Biltmore Village.</p>
+                <p>Discover original paintings, sculpture and photography by regional, national and international artists both acclaimed and emerging, chosen for their artistry, individuality and enduring beauty.</p>
+                <a class="ag-text-link" href="about.html">Our story <span aria-hidden="true">&rarr;</span></a>
             </div>
-
-
-            <div class="about-content">
-
-
-                <p class="eyebrow">
-                    OUR STORY
-                </p>
-
-
-                <h2>
-                    About the Gallery
-                </h2>
-
-
-                <p>
-
-                    Established in England in 1982,
-                    Ambleside Gallery has developed
-                    a reputation for presenting
-                    exceptional fine art to collectors
-                    from near and far.
-
-                </p>
-
-
-                <p>
-
-                    The gallery brings together
-                    artists whose work reflects
-                    remarkable craftsmanship,
-                    originality, integrity
-                    and artistic depth.
-
-                </p>
-
-
-                <a
-                    href="about.html"
-                    class="text-link"
-                >
-                    Read more about the gallery →
-                </a>
-
-
+            <div class="ag-works" id="agWorks">
+                <div class="ag-works-top">
+                    <h2>Selected Works</h2>
+                    <div class="ag-controls" aria-label="Selected works slideshow controls">
+                        <button id="agPrevious" type="button" aria-label="Previous artwork" disabled>&larr;</button>
+                        <button id="agPause" class="ag-play" type="button" aria-label="Play selected works slideshow" disabled>Play</button>
+                        <button id="agNext" type="button" aria-label="Next artwork" disabled>&rarr;</button>
+                    </div>
+                </div>
+                <figure class="ag-figure" id="agFigure">
+                    <div class="ag-artstage" id="agArtStage">
+                        <img id="agSlideImage" class="ag-slide-image" src="images/price-yorkshire-farmhouse-hero.png" alt="Yorkshire Farmhouse by Nigel Price" decoding="async">
+                    </div>
+                    <figcaption class="ag-work-caption" id="agCaption" aria-live="polite">
+                        <div class="ag-work-label">
+                            <h3 id="agArtworkTitle">Yorkshire Farmhouse</h3>
+                            <p id="agArtistName">Nigel Price</p>
+                            <p id="agDetails" class="ag-art-details"></p>
+                            <p id="agPrice" class="ag-price">Inquire for price</p>
+                        </div>
+                        <div class="ag-work-actions">
+                            <a id="agInquiryLink" class="ag-green-button" href="mailto:alexandrea@amblesidegallery.com?subject=Artwork%20inquiry%3A%20Yorkshire%20Farmhouse%20%E2%80%94%20Nigel%20Price">Inquire about this work <span aria-hidden="true">&rarr;</span></a>
+                            <a id="agArtistLink" class="ag-text-link" href="artists/nigel-price.html">View Artist <span aria-hidden="true">&rarr;</span></a>
+                        </div>
+                    </figcaption>
+                </figure>
             </div>
-
-
         </section>
 
-
-
-        <!-- =========================================
-             ABOUT THE ARTISTS
-        ========================================== -->
-
-        <section class="about-block artists-about">
-
-
-            <div class="about-content">
-
-
-                <p class="eyebrow">
-                    THE ARTISTS
-                </p>
-
-
-                <h2>
-                    Artists of skill
-                    and distinction.
-                </h2>
-
-
-                <p>
-
-                    Ambleside represents painters,
-                    sculptors and photographers
-                    whose work demonstrates
-                    exceptional artistic ability
-                    and a distinctive point of view.
-
-                </p>
-
-
-                <p>
-
-                    The collection encompasses
-                    artists working across watercolor,
-                    oil, pastel, photography,
-                    sculpture and other media.
-
-                </p>
-
-
-                <a
-                    href="artists.html"
-                    class="text-link"
-                >
-                    Explore our artists →
-                </a>
-
-
-            </div>
-
-
-
-          <div class="about-image artists-preview-image">
-
-    <img
-        id="representedArtistShuffle"
-        src="images/weixing-lexington-lady.webp"
-        alt="Artwork by an artist represented by Ambleside Gallery"
-    >
-
-</div>
-
+        <section class="ag-search ag-container" aria-label="Search artworks">
+            <form class="ag-search-form" action="search.html" method="get" role="search">
+                <label for="agSearch">Find a work you love.</label>
+                <div class="ag-search-field">
+                    <input id="agSearch" type="search" name="q" placeholder="Search by artist, artwork or exhibition" required>
+                    <button type="submit">Search <span aria-hidden="true">&rarr;</span></button>
+                </div>
+            </form>
         </section>
 
-
-
-      <!-- =========================================
-     FEATURED ARTIST
-========================================= -->
-
-<section class="featured-artist section">
-
-    <div class="section-container">
-
-        <div class="featured-artist-heading">
-
-            <p class="eyebrow">
-                FEATURED ARTIST
-            </p>
-
-            <h2 id="featuredArtistName">
-                Guan Weixing
-            </h2>
-
-        </div>
-
-
-        <div class="featured-artist-grid">
-
-            <div class="artist-artwork">
-
-                <img
-                    id="featuredArtistImage"
-                    src="images/weixing-lexington-lady.webp"
-                    alt="Artwork by Guan Weixing"
-                >
-
+        <section class="ag-collect" aria-labelledby="agCollectTitle">
+            <div class="ag-container">
+                <div class="ag-collect-intro">
+                    <h2 id="agCollectTitle">Live with art.</h2>
+                    <p>Whether you're discovering your first original work or seeking the right piece for a space, we'd love to help you find it.</p>
+                </div>
+                <div class="ag-paths">
+                    <article>
+                        <h3>For Collectors</h3>
+                        <p>Explore the work of our represented artists and discover a piece that speaks to you.</p>
+                        <a class="ag-text-link" href="artists.html">Explore artists <span aria-hidden="true">&rarr;</span></a>
+                    </article>
+                    <article>
+                        <h3>For Designers &amp; Businesses</h3>
+                        <p>Looking for original art for a residence, hospitality space, office or design project? Tell us about your vision.</p>
+                        <a class="ag-text-link" href="mailto:alexandrea@amblesidegallery.com?subject=Art%20sourcing%20inquiry%20%E2%80%94%20Ambleside%20Gallery&amp;body=Hello%20Ambleside%2C%0A%0AI%27m%20interested%20in%20original%20art%20for%20a%20project.%0A%0AProject%20or%20space%3A%0APreferred%20style%20or%20medium%3A%0AApproximate%20budget%20%28optional%29%3A%0A%0AThank%20you.">Discuss a project <span aria-hidden="true">&rarr;</span></a>
+                    </article>
+                    <article>
+                        <h3>Additional Works</h3>
+                        <p>Discover fine art beyond our represented artists, spanning a variety of styles and media.</p>
+                        <a class="ag-text-link" href="additional-works.html">Discover more works <span aria-hidden="true">&rarr;</span></a>
+                    </article>
+                </div>
             </div>
+        </section>
 
-
-            <div class="artist-description">
-
-                <h3 id="featuredArtistTitle">
-                    Masterful watercolor.
-                </h3>
-
-                <p id="featuredArtistText">
-                    Discover the extraordinary watercolor
-                    work of Guan Weixing, distinguished by
-                    sensitivity, atmosphere and remarkable
-                    technical command.
-                </p>
-
-                <a
-                    id="featuredArtistLink"
-                    href="artists/guan-weixing.html"
-                    class="button button-dark"
-                >
-                    View Artist
-                </a>
-
+        <section class="ag-culture ag-container" aria-label="Experience Ambleside">
+            <div class="ag-culture-story">
+                <h2>Experience Ambleside.</h2>
+                <p>Discover our exhibitions and the gallery's appreciation for music, alongside the work of our artists.</p>
+                <div class="ag-culture-links">
+                    <a class="ag-text-link" href="exhibitions.html">Exhibitions <span aria-hidden="true">&rarr;</span></a>
+                    <a class="ag-text-link" href="music.html">Music at Ambleside <span aria-hidden="true">&rarr;</span></a>
+                </div>
             </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-    <!-- =========================================
-         FOOTER
-    ========================================== -->
-
-    <footer class="site-footer">
-
-
-        <div class="footer-top">
-
-
-            <div class="footer-brand">
-
-                <h2>
-                    AMBLESIDE GALLERY
-                </h2>
-
-
-                <p>
-                    Fine Art Gallery
-                </p>
-
+            <div class="ag-visit">
+                <h2>Visit the Gallery</h2>
+                <address>30 All Souls Crescent<br>Historic Biltmore Village<br>Asheville, North Carolina</address>
+                <p>Monday &ndash; Saturday, 10 am &ndash; 6 pm<br>Sunday, noon &ndash; 5 pm</p>
+                <div class="ag-culture-links">
+                    <a class="ag-text-link" href="contact.html">Plan your visit <span aria-hidden="true">&rarr;</span></a>
+                    <a class="ag-phone" href="tel:+18284238715">(828) 423-8715</a>
+                </div>
             </div>
+        </section>
+    </main>
 
-
-
-            <div class="footer-links">
-
-
+    <footer class="ag-footer">
+        <div class="ag-container">
+            <div class="ag-footer-main">
                 <div>
-
-                    <h3>
-                        Explore
-                    </h3>
-
-
-                    <a href="artists.html">
-                        Artists
-                    </a>
-
-                    <a href="collection.html">
-                        Additional Works
-                    </a>
-
-                    <a href="exhibitions.html">
-                        Exhibitions
-                    </a>
-
+                    <a class="ag-wordmark" href="index.html">Ambleside Gallery</a>
+                    <p>Manchester, England &middot; Established 1982</p>
                 </div>
-
-
-
-                <div>
-
-                    <h3>
-                        Gallery
-                    </h3>
-
-
-                    <a href="about.html">
-                        About
-                    </a>
-
-                    <a href="contact.html">
-                        Contact
-                    </a>
-
-                    <a href="music.html">
-                        Music at Ambleside
-                    </a>
-
+                <div class="ag-footer-contact">
+                    <a href="mailto:alexandrea@amblesidegallery.com">alexandrea@amblesidegallery.com</a>
+                    <a href="https://www.instagram.com/amblesidegallery/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.facebook.com/amblesidegallery/" target="_blank" rel="noopener noreferrer">Facebook</a>
                 </div>
-
-
             </div>
-
-
+            <div class="ag-footer-bottom">
+                <p>&copy; 2026 Ambleside Gallery</p>
+                <p>Website development by Alexandrea Thomson</p>
+            </div>
         </div>
-
-
-
-        <div class="footer-bottom">
-
-
-            <p>
-                © 2026 Ambleside Gallery
-            </p>
-
-
-            <p>
-                30 All Souls Crescent, Asheville, North Carolina
-            </p>
-
-            <p class="website-credit">
-                Website Development by 
-                <span>
-                     Alexandrea Thomson
-
-                </span>
-            </p>
-        </div>
-
-
     </footer>
 
-<!-- =========================================
-     MASTER SITE DATA
-========================================= -->
-
-<script src="artwork-data.js"></script>
-<script src="represented-artists.js"></script>
-
-
-<!-- =========================================
-     HOMEPAGE INTERACTIONS
-========================================= -->
-
-<script>
-
-document.addEventListener("DOMContentLoaded", () => {
-
-    const heroArtwork =
-        document.getElementById("heroArtwork");
-
-    const collectionShuffle =
-        document.getElementById("collectionShuffle");
-
-    const featuredShuffle =
-        document.getElementById("featuredShuffle");
-
-    const representedArtistShuffle =
-        document.getElementById(
-        "representedArtistShuffle"
-    );
-  /* =========================================
-       FEATURED ARTIST ELEMENTS
-    ========================================== */
-
-    const featuredArtistName =
-        document.getElementById(
-            "featuredArtistName"
-        );
-
-    const featuredArtistImage =
-        document.getElementById(
-            "featuredArtistImage"
-        );
-
-    const featuredArtistTitle =
-        document.getElementById(
-            "featuredArtistTitle"
-        );
-
-    const featuredArtistText =
-        document.getElementById(
-            "featuredArtistText"
-        );
-
-    const featuredArtistLink =
-        document.getElementById(
-            "featuredArtistLink"
-        );
-    /* =========================================
-       RANDOM FEATURED ARTIST
-    ========================================== */
-
-    if (
-        window.representedArtists &&
-        Array.isArray(window.representedArtists)
-    ) {
-
-        const homepageArtists =
-            window.representedArtists.filter(
-                artist =>
-                    artist.homepageReady === true &&
-                    artist.cardImage &&
-                    artist.page
-            );
-
-
-        if (homepageArtists.length) {
-
-            const featuredArtist =
-                homepageArtists[
-                    Math.floor(
-                        Math.random() *
-                        homepageArtists.length
-                    )
-                ];
-
-
-            featuredArtistName.textContent =
-                featuredArtist.name;
-
-
-            featuredArtistImage.src =
-                featuredArtist.cardImage;
-
-
-            featuredArtistImage.alt =
-                `Artwork by ${featuredArtist.name}`;
-
-
-            featuredArtistTitle.textContent =
-                featuredArtist.featureTitle || "";
-
-
-            featuredArtistText.textContent =
-                featuredArtist.featureText || "";
-
-
-            featuredArtistLink.href =
-                featuredArtist.page;
-
-        }
-
-    }
-    /* =========================================
-   REPRESENTED ARTIST ROTATION
-========================================= */
-
-if (
-    representedArtistShuffle &&
-    representedArtistImages.length
-) {
-
-    setInterval(() => {
-
-        rotateImage(
-            representedArtistShuffle,
-            representedArtistImages,
-            "shuffle-fade"
-        );
-
-    }, 7000);
-
-}
-    /* =========================================
-       MAKE SURE ARTWORK DATA EXISTS
-    ========================================== */
-
-    if (!window.artworks || !Array.isArray(window.artworks)) {
-
-        console.error(
-            "Ambleside artwork-data.js did not load."
-        );
-
-        return;
-    }
-
-
-    /* =========================================
-       AVAILABLE COLLECTION IMAGES
-    ========================================== */
-
-    
-const collectionImages =
-    window.artworks
-        .filter(artwork =>
-            artwork.image &&
-            artwork.artist !== "Deborah Squier"
-        )
-        .map(artwork => artwork.image);
-
-
-    /* =========================================
-       FEATURED IMAGES
-    ========================================== */
-
-   
-const featuredImages =
-    window.artworks
-        .filter(artwork =>
-            artwork.featured === true &&
-            artwork.image &&
-            artwork.artist !== "Deborah Squier"
-        )
-        .map(artwork => artwork.image);
-
-
-/* =========================================
-   CURATED HOMEPAGE HERO IMAGES
-
-   Each artwork has its own focal position
-   so the hero crop respects the composition.
-========================================= */
-
-const heroImages = [
-
-    {
-        src: "images/weixing-shandong-villager.webp",
-        position: "58% center"
-    },
-
-    {
-        src: "images/akers-autumn-farm.webp",
-        position: "58% center"
-    },
-
-    {
-        src: "images/oversmith-winters-gate-hero.webp",
-        position: "58% center"
-    },
-    {
-        src: "images/christopher-distant-fog-hero.webp",
-        position: "58% center"
-    },
-
-    {
-        src: "images/squier-epiphany-hero.webp",
-        position: "58% center"
-    },
-
-    {
-        src: "images/sider-seeking-light.webp",
-        position: "58% center"
-    },
-
-    {
-        src: "images/dyakonov-studio-7-hero.webp",
-        position: "58% center"
-    },
-
-    {
-        src: "images/schillaci-two-pears-hero.png",
-        position: "58% center"
-    },
-
-    {
-        src: "images/houghton-echos-of-the-ancients-hero.png",
-        position: "58% center"
-    },
-
-    {
-        src: "images/dews-slippery-slope-hero.webp",
-        position: "58% center"
-    },
-
-];
-    /* =========================================
-       CHOOSE A DIFFERENT IMAGE
-    ========================================== */
-
-    function chooseDifferentImage(
-        images,
-        currentSrc
-    ) {
-
-        if (!images.length) {
-            return null;
-        }
-
-
-        if (images.length === 1) {
-            return images[0];
-        }
-
-
-        let nextImage;
-
-
-        do {
-
-            nextImage =
-                images[
-                    Math.floor(
-                        Math.random() *
-                        images.length
-                    )
-                ];
-
-        }
-        while (
-            currentSrc &&
-            currentSrc.includes(nextImage)
-        );
-
-
-        return nextImage;
-
-    }
-
-
-    /* =========================================
-       PRELOAD THEN FADE
-
-       Important:
-       We load the new image BEFORE removing
-       the old image. This prevents the white
-       flash you were seeing.
-    ========================================== */
-
-    function rotateImage(
-        element,
-        images,
-        fadeClass
-    ) {
-
-        if (!element || !images.length) {
-            return;
-        }
-
-
-        const nextImage =
-            chooseDifferentImage(
-                images,
-                element.src
-            );
-
-
-        if (!nextImage) {
-            return;
-        }
-
-
-        const preloader =
-            new Image();
-
-
-        preloader.onload = () => {
-
-            element.classList.add(fadeClass);
-
-
-            setTimeout(() => {
-
-                element.src = nextImage;
-
-                element.classList.remove(
-                    fadeClass
-                );
-
-            }, 550);
-
-        };
-
-
-        preloader.onerror = () => {
-
-            console.error(
-                "Could not load image:",
-                nextImage
-            );
-
-        };
-
-
-        preloader.src = nextImage;
-
-    }
-
-
-
-/* =========================================
-   AMBLESIDE GALLERY
-   SMOOTH HOMEPAGE HERO ROTATION
-========================================= */
-
-if (heroArtwork && heroImages.length) {
-
-    let currentHeroIndex = 0;
-    let isTransitioning = false;
-
-    const ROTATION_INTERVAL = 8000;
-    const FADE_DELAY = 550;
-
-    /* =========================================
-       PRELOAD AND DECODE ARTWORK
-    ========================================= */
-
-    function preloadArtwork(src) {
-
-        return new Promise((resolve, reject) => {
-
-            const image = new Image();
-
-            image.onload = async () => {
-
-                try {
-
-                    if (image.decode) {
-                        await image.decode();
-                    }
-
-                } catch (error) {
-                    // The image is still usable.
+    <script src="artwork-data.js"></script>
+    <script src="represented-artists.js"></script>
+    <script>
+    (() => {
+        "use strict";
+        const EMAIL = "alexandrea@amblesidegallery.com";
+        const $ = id => document.getElementById(id);
+        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+        const valid = value => typeof value === "string" && value.trim() !== "" && value.trim().toLowerCase() !== "null";
+        const normalize = value => String(value || "").normalize("NFKC").toLowerCase().trim().replace(/\s+/g, " ");
+        const pageFor = (artist, work) => [artist.page, work.artistPage].find(page =>
+            valid(page) && /^artists\/[a-z0-9_\-]+\.html$/i.test(page.trim()))?.trim() || "artists.html";
+
+        const mailto = (subject, body) =>
+            "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+
+        function displayPrice(price) {
+            if (typeof price === "number" && Number.isFinite(price) && price > 0) {
+                return new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: price % 1 ? 2 : 0 }).format(price);
+            }
+            if (valid(price)) {
+                const value = price.trim();
+                if (/sold|unavailable|not for sale|reserved/i.test(value)) return value;
+                if (/^\$?[\d,]+(?:\.\d{1,2})?$/.test(value)) {
+                    const amount = Number(value.replace(/[$,]/g, ""));
+                    if (amount > 0) return displayPrice(amount);
                 }
-
-                resolve();
-
-            };
-
-            image.onerror = () => {
-                reject(
-                    new Error(
-                        "Unable to load artwork: " + src
-                    )
-                );
-            };
-
-            image.src = src;
-
-        });
-
-    }
-
-
-    /* =========================================
-       CHOOSE NEXT ARTWORK
-    ========================================= */
-
-    function chooseNextArtwork() {
-
-        if (heroImages.length === 1) {
-            return currentHeroIndex;
+            }
+            return "Inquire for price";
         }
 
-        let nextIndex;
-
-        do {
-
-            nextIndex = Math.floor(
-                Math.random() * heroImages.length
-            );
-
-        } while (nextIndex === currentHeroIndex);
-
-        return nextIndex;
-
-    }
-
-
-    /* =========================================
-       CHANGE HERO ARTWORK
-    ========================================= */
-
-    async function changeHeroArtwork() {
-
-        if (isTransitioning || heroImages.length < 2) {
-            return;
-        }
-
-        isTransitioning = true;
-
-        const nextIndex = chooseNextArtwork();
-        const nextHero = heroImages[nextIndex];
-
-        try {
-
-            // Fully load the next painting first.
-            await preloadArtwork(nextHero.src);
-
-            // Fade the current painting.
-            heroArtwork.classList.add("hero-fade");
-
-            // Wait for the fade to complete.
-            await new Promise(resolve => {
-                setTimeout(resolve, FADE_DELAY);
+        function preload(src) {
+            return new Promise((resolve, reject) => {
+                const im = new Image();
+                const timeout = setTimeout(() => reject(new Error("Image load timeout")), 12000);
+                im.onload = async () => {
+                    clearTimeout(timeout);
+                    try { if (im.decode) await im.decode(); } catch (_) {}
+                    resolve(im);
+                };
+                im.onerror = () => { clearTimeout(timeout); reject(new Error(src)); };
+                im.src = src;
             });
-
-            // Replace the painting.
-            heroArtwork.src = nextHero.src;
-
-            heroArtwork.style.objectPosition =
-                nextHero.position || "center center";
-
-            // Fade the new painting back in.
-            heroArtwork.classList.remove("hero-fade");
-
-            currentHeroIndex = nextIndex;
-
-        } catch (error) {
-
-            console.warn(error.message);
-
-        } finally {
-
-            isTransitioning = false;
-
         }
 
-    }
+        // The single slideshow swaps one decoded artwork at a time. It plays
+        // only while visible, and pauses when visitors focus or use the controls.
+        function carousel(options) {
+            const { slides, region, next, prev, pause, live, interval, initialPlaying, showSlide } = options;
+            let index = options.index ?? 0;
+            let playing = initialPlaying && !reduceMotion.matches;
+            let visible = !("IntersectionObserver" in window);
+            let busy = false;
+            let timer = null;
+            const failed = new Set();
 
+            function schedule() {
+                clearTimeout(timer);
+                timer = null;
+                pause.textContent = playing ? "Pause" : "Play";
+                pause.setAttribute("aria-label", (playing ? "Pause " : "Play ") + options.name + " slideshow");
+                live.setAttribute("aria-live", playing ? "off" : "polite");
+                next.disabled = prev.disabled = pause.disabled = slides.length < 2;
+                if (playing && visible && !document.hidden && slides.length > 1 && !busy) {
+                    timer = setTimeout(() => move(index + 1, 1), interval);
+                }
+            }
 
-    /* =========================================
-       INITIAL ARTWORK
-    ========================================= */
+            async function move(target, direction) {
+                if (busy || !slides.length) return;
+                clearTimeout(timer);
+                busy = true;
+                try {
+                    for (let i = 0; i < slides.length; i++) {
+                        const candidate = ((target + direction * i) % slides.length + slides.length) % slides.length;
+                        if (failed.has(candidate)) continue;
+                        if (candidate === index && slides.length > 1) continue;
+                        try {
+                            const loaded = await preload(slides[candidate].src);
+                            showSlide(slides[candidate], loaded);
+                            index = candidate;
+                            break;
+                        } catch (error) {
+                            failed.add(candidate);
+                            console.warn("Skipping unavailable Ambleside image:", slides[candidate].src);
+                        }
+                    }
+                } finally {
+                    busy = false;
+                    schedule();
+                }
+            }
 
-    const firstHero = heroImages[0];
+            prev.addEventListener("click", () => { playing = false; schedule(); move(index - 1, -1); });
+            next.addEventListener("click", () => { playing = false; schedule(); move(index + 1, 1); });
+            pause.addEventListener("click", () => { playing = !playing; schedule(); });
+            region.addEventListener("focusin", event => {
+                if (!region.contains(event.relatedTarget)) { playing = false; schedule(); }
+            });
+            // Stop automatic transitions if the user's pointer is over an
+            // artwork link. A deliberate Play action may resume it.
+            region.querySelectorAll("a").forEach(link => link.addEventListener("pointerenter", () => {
+                playing = false; schedule();
+            }));
+            if ("IntersectionObserver" in window) {
+                const observer = new IntersectionObserver(entries => {
+                    const entry = entries[0];
+                    visible = entry.isIntersecting && entry.intersectionRatio >= .28;
+                    schedule();
+                }, { threshold: [.28] });
+                observer.observe(region);
+            }
+            document.addEventListener("visibilitychange", schedule);
+            if (reduceMotion.addEventListener) reduceMotion.addEventListener("change", event => {
+                if (event.matches) { playing = false; schedule(); }
+            });
+            schedule();
+            return { move };
+        }
 
-    heroArtwork.src = firstHero.src;
+        // If the opening image cannot load, retain a readable hero and point
+        // visitors to the artist directory instead of showing a broken picture.
+        const heroImage = $("agHeroImage");
+        function heroFallback() {
+            heroImage.hidden = true;
+            $("agHero").classList.add("ag-hero-fallback");
+            $("agHeroLink").href = "artists.html";
+            $("agHeroLink").textContent = "Explore the Artists →";
+        }
+        if (heroImage.complete && !heroImage.naturalWidth) heroFallback();
+        else heroImage.addEventListener("error", heroFallback, {once:true});
 
-    heroArtwork.style.objectPosition =
-        firstHero.position || "center center";
+        // The gallery's existing databases are the single source of artwork metadata.
+        const roster = Array.isArray(window.representedArtists) ? window.representedArtists : [];
+        const artworks = Array.isArray(window.artworks) ? window.artworks : [];
+        const groups = [];
+        const seen = new Set();
+        for (const artist of roster) {
+            if (!artist || !valid(artist.name) || seen.has(normalize(artist.name))) continue;
+            seen.add(normalize(artist.name));
+            const images = new Set();
+            const works = artworks
+                .filter(work => work && normalize(work.artist) === normalize(artist.name) && valid(work.image) && !/\bsold\b|not for sale|unavailable/i.test(String(work.price || "")) && work.sold !== true && !/^(sold|not for sale|unavailable)$/i.test(String(work.status || "")))
+                .sort((a,b) => Number(b.featured === true) - Number(a.featured === true))
+                .filter(work => {
+                    if (images.has(work.image)) return false;
+                    images.add(work.image);
+                    return true;
+                });
+            // Let Nigel's complete watercolor open the slideshow, rather than
+            // cropping it in the hero. All other artists keep their turn.
+            if (normalize(artist.name) === "nigel price") {
+                const chosen = works.findIndex(work => normalize(work.title) === "yorkshire farmhouse");
+                if (chosen > 0) works.unshift(...works.splice(chosen, 1));
+            }
+            if (works.length) groups.push({artist, works});
+        }
 
+        // Rotate through artists fairly: one work from each before a second work.
+        // Nigel opens the first round; the directory order otherwise remains intact.
+        const openingGroup = groups.findIndex(group => normalize(group.artist.name) === "nigel price");
+        if (openingGroup > 0) groups.unshift(...groups.splice(openingGroup, 1));
+        const slides = [];
+        const rounds = Math.max(0, ...groups.map(group => group.works.length));
+        for (let round = 0; round < rounds; round++) {
+            for (const {artist, works} of groups) {
+                const work = works[round];
+                if (!work) continue;
+                slides.push({
+                    src:work.image, title:work.title || "Untitled", artist:artist.name,
+                    page:pageFor(artist, work), medium:valid(work.medium) ? work.medium : "",
+                    dimensions:valid(work.dimensions) ? work.dimensions : "", price:displayPrice(work.price)
+                });
+            }
+        }
 
-    /* =========================================
-       START ROTATION
-    ========================================= */
-
-    setInterval(() => {
-
-        changeHeroArtwork();
-
-    }, ROTATION_INTERVAL);
-
-}
-
-
-
-    /* =========================================
-       COLLECTION ROTATION
-    ========================================== */
-
-    if (
-        collectionShuffle &&
-        collectionImages.length
-    ) {
-
-        setInterval(() => {
-
-            rotateImage(
-                collectionShuffle,
-                collectionImages,
-                "shuffle-fade"
+        let image = $("agSlideImage");
+        function setWorkMetadata(slide) {
+            const details = [slide.medium, slide.dimensions].filter(Boolean).join(" · ");
+            $("agArtworkTitle").textContent = slide.title;
+            $("agArtistName").textContent = slide.artist;
+            $("agDetails").textContent = details;
+            $("agDetails").hidden = !details;
+            $("agPrice").textContent = slide.price;
+            $("agArtistLink").href = slide.page;
+            $("agInquiryLink").href = mailto(
+                "Artwork inquiry: " + slide.title + " — " + slide.artist,
+                "Hello Ambleside,\n\nI'm interested in " + slide.title + " by " + slide.artist + ".\n"
+                + (details ? "Details: " + details + "\n" : "")
+                + "Could you please confirm availability and pricing, and let me know more about acquiring this work?\n\nThank you."
             );
+        }
 
-        }, 6500);
+        function displayWork(slide, loaded) {
+            loaded.id = "agSlideImage";
+            loaded.className = "ag-slide-image ag-enter";
+            loaded.alt = slide.title + " by " + slide.artist;
+            loaded.decoding = "async";
+            image.replaceWith(loaded);
+            image = loaded;
+            setWorkMetadata(slide);
+        }
 
-    }
-
-
-    /* =========================================
-       FEATURED ROTATION
-    ========================================== */
-
-    if (
-        featuredShuffle &&
-        featuredImages.length
-    ) {
-
-        setInterval(() => {
-
-            rotateImage(
-                featuredShuffle,
-                featuredImages,
-                "shuffle-fade"
-            );
-
-        }, 8000);
-
-    }
-
-});
-
-</script>
+        if (slides.length) {
+            const initial = slides.findIndex(slide => slide.src === image.getAttribute("src"));
+            const workCarousel = carousel({
+                name:"selected works", slides, index:initial, region:$("agWorks"), prev:$("agPrevious"),
+                next:$("agNext"), pause:$("agPause"), live:$("agCaption"), interval:11000, initialPlaying:true, showSlide:displayWork
+            });
+            if (initial >= 0) {
+                setWorkMetadata(slides[initial]);
+                if (image.complete && !image.naturalWidth) workCarousel.move(initial + 1, 1);
+                else image.addEventListener("error", () => workCarousel.move(initial + 1, 1), {once:true});
+            } else workCarousel.move(0, 1);
+        } else {
+            console.warn("Ambleside preview: artwork or represented artist data unavailable; showing the initial artwork.");
+        }
+    })();
+    </script>
 </body>
-
 </html>

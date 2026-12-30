@@ -160,12 +160,12 @@ window.artworks = [
         price: 8600,
         category: "sculpture",
 
-        image: "images/caviness-delphi-03.jpg",
+        image: "images/caviness-delphi-00.webp",
 
         images: [
+            "images/caviness-delphi-00.webp",
             "images/caviness-delphi-03.jpg",
             "images/caviness-delphi-02.jpg",
-            "images/caviness-delphi-01.jpg",
             "images/caviness-delphi-detail-01.jpg"
         ],
 
