@@ -141,10 +141,10 @@ window.artworks = [
         price: 1400,
         category: "sculpture",
 
-        image: "images/caviness-chaco-doorways-01.jpg",
+        image: "images/caviness-chaco-doorway-00.webp",
 
         images: [
-            "images/caviness-chaco-doorways-01.jpg"
+            "images/caviness-chaco-doorway-00.webp"
         ],
 
         heroImage: null,
@@ -176,16 +176,57 @@ window.artworks = [
 
     {
         artist: "Brad & Bryan Caviness",
-        title: "Egyptian Temple",
+        title: "Laon Cathedral, France",
         medium: "Ceramic",
-        dimensions: "",
-        price: 2500,
+        dimensions: null,
+        price: 3600,
         category: "sculpture",
 
-        image: "images/caviness-egyptian-temple-01.jpg",
+        image: "images/caviness-laon-cathedral-france-00.webp",
 
         images: [
-            "images/caviness-egyptian-temple-01.jpg"
+            "images/caviness-laon-cathedral-france-00.webp",
+            "images/caviness-laon-cathedral-france-detail-01.webp",
+        ],
+
+        heroImage: null,
+        artistPage: "artists/brad-bryan-caviness.html",
+        featured: false
+    },
+
+    {
+        artist: "Brad & Bryan Caviness",
+        title: "Florence, Italy",
+        medium: "Ceramic",
+        dimensions: null,
+        price: 3600,
+        category: "sculpture",
+
+        image: "images/caviness-florence-italy-00.webp",
+
+        images: [
+            "images/caviness-florence-italy-00.webp",
+            "images/caviness-florence-italy-detail.webp",
+        ],
+
+        heroImage: null,
+        artistPage: "artists/brad-bryan-caviness.html",
+        featured: false
+    },
+
+    {
+        artist: "Brad & Bryan Caviness",
+        title: "South Utah Grainary",
+        medium: "Ceramic",
+        dimensions: null,
+        price: 4500,
+        category: "sculpture",
+
+        image: "images/caviness-south-utah-grainary-00.webp",
+
+        images: [
+            "images/caviness-south-utah-grainary-00.webp",
+            "images/caviness-south-utah-grainary-detail.webp",
         ],
 
         heroImage: null,
